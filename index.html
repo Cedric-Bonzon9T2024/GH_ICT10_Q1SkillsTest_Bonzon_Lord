@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Food Ordering System</title>
+    <!-- PyScript CDN -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.1.1/core.css">
+    <script defer src="https://pyscript.net/releases/2025.1.1/core.js"></script>
+    <style>
+        /* Simple box for the summary */
+        #output {
+            border: 1px solid black;
+            padding: 10px;
+            width: 300px;
+            margin-top: 10px;
+            background-color: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+    <h1>Food Ordering System</h1>
+
+    <h3>Menu:</h3>
+    <form id="menuForm">
+        <input type="checkbox" name="item" value="Cheeseburger"> Cheeseburger<br>
+        <input type="checkbox" name="item" value="Fried Chicken"> Fried Chicken<br>
+        <input type="checkbox" name="item" value="Pepperoni Pizza"> Pepperoni Pizza<br>
+        <input type="checkbox" name="item" value="BBQ Ribs"> BBQ Ribs<br>
+        <input type="checkbox" name="item" value="French Fries"> French Fries<br>
+        <input type="checkbox" name="item" value="Caesar Salad" checked> Caesar Salad<br>
+        <input type="checkbox" name="item" value="Iced Tea" checked> Iced Tea<br>
+        <input type="checkbox" name="item" value="Soda"> Soda<br>
+        <input type="checkbox" name="item" value="Milkshake"> Milkshake<br>
+        <input type="checkbox" name="item" value="Apple Pie"> Apple Pie<br>
+    </form>
+
+    <h3>Customer Details:</h3>
+    <input type="text" id="name" placeholder="Enter your name"><br>
+    <input type="text" id="address" placeholder="Enter your address"><br>
+    <input type="text" id="contact" placeholder="Enter your contact number"><br><br>
+
+    <button py-click="create_order()">Create Order</button>
+
+    <h3>Order Summary:</h3>
+    <div id="output">No order yet.</div>
+
+    <!-- Load Python file -->
+    <py-config>
+        [[fetch]]
+        files = ["main.py"]
+    </py-config>
+</body>
+</html>
+
